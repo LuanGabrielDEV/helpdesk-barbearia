@@ -25,4 +25,45 @@ public class Feedback {
     @ManyToOne
     @JoinColumn(name = "id_chamado")
     private Chamado chamado;
+
+    //Getters e Setters
+    public Long getIdFeedback() {
+        return idFeedback;
+    }
+
+    public void setIdFeedback(Long idFeedback) {
+        this.idFeedback = idFeedback;
+    }
+
+    public LocalDateTime getDataCriacao() {
+        return dataCriacao;
+    }
+
+    public void setDataCriacao(LocalDateTime dataCriacao) {
+        this.dataCriacao = dataCriacao;
+    }
+
+    public int getNota() {
+        return nota;
+    }
+
+    public void setNota(int nota) {
+        this.nota = nota;
+    }
+
+    public String getComentario() {
+        return comentario;
+    }
+
+    public void setComentario(String comentario) {
+        this.comentario = comentario;
+    }
+
+    public Chamado getChamado() {
+        return chamado;
+    }
+
+    public void setChamado(Chamado chamado) {
+        this.chamado = chamado;
+    }
 }
